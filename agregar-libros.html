@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agregar Libro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+
+    <div class="auth-container">
+
+        <div class="auth-card">
+
+            <a href="dashboard.html" class="back-home">
+                ← Volver al dashboard
+            </a>
+
+            <h1>➕ Agregar libro</h1>
+
+            <form id="libroForm">
+
+                <label>Título</label>
+                <input type="text" id="titulo" required>
+
+                <label>Autor</label>
+                <input type="text" id="autor" required>
+
+                <label>Categoría</label>
+                <select id="categoria" required>
+                    <option value="">Seleccionar</option>
+                    <option>Terror</option>
+                    <option>Amor</option>
+                    <option>Comedia</option>
+                    <option>Fantasía</option>
+                </select>
+
+                <label>Cantidad disponible</label>
+                <input type="number" id="cantidad" required>
+
+                <button class="auth-button">
+                    Guardar libro
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

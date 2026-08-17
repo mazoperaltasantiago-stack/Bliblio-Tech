@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Biblio Tech</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="logo">
+            📚 Biblio <span>Tech</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="#categorias">Categorías</a>
+            <a href="#libros">Libros</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+        <div class="header-buttons">
+            <button class="theme-btn" onclick="cambiarTema()">🌙</button>
+
+            <a href="login.html" class="btn-login">
+                Iniciar sesión
+            </a>
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+
+        <div class="hero-content">
+
+            <span class="tag">
+                📖 Tu mundo de conocimiento
+            </span>
+
+            <h1>
+                Descubre tu próxima
+                <span>gran historia</span>
+            </h1>
+
+            <p>
+                Explora nuestra biblioteca digital y encuentra
+                libros para aprender, imaginar y disfrutar.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#libros" class="btn-primary">
+                    Explorar libros 📚
+                </a>
+
+                <a href="registro.html" class="btn-secondary">
+                    Registrarme
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-book">
+            📚
+        </div>
+
+    </section>
+
+
+    <!-- BUSCADOR -->
+    <section class="search-section">
+
+        <h2>🔎 Encuentra tu libro</h2>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="buscador"
+                placeholder="Busca un libro..."
+                onkeyup="buscarLibro()"
+            >
+
+            <button onclick="buscarLibro()">
+                Buscar
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORÍAS -->
+    <section id="categorias">
+
+        <div class="section-title">
+
+            <span>CATEGORÍAS</span>
+
+            <h2>Explora por género</h2>
+
+            <p>
+                Encuentra libros según tus gustos.
+            </p>
+
+        </div>
+
+
+        <div class="categories">
+
+            <div class="category-card"
+                 onclick="filtrarCategoria('Terror')">
+
+                <div>👻</div>
+
+                <h3>Terror</h3>
+
+                <p>
+                    Historias que te harán temblar.
+                </p>
+
+            </div>
+
+
+            <div class="category-card"
+                 onclick="filtrarCategoria('Amor')">
+
+                <div>❤️</div>
+
+                <h3>Amor</h3>
+
+                <p>
+                    Historias para enamorarse.
+                </p>
+
+            </div>
+
+
+            <div class="category-card"
+                 onclick="filtrarCategoria('Comedia')">
+
+                <div>😂</div>
+
+                <h3>Comedia</h3>
+
+                <p>
+                    Historias para reír.
+                </p>
+
+            </div>
+
+
+            <div class="category-card"
+                 onclick="filtrarCategoria('Fantasía')">
+
+                <div>🧙</div>
+
+                <h3>Fantasía</h3>
+
+                <p>
+                    Mundos llenos de magia.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LIBROS -->
+    <section class="books-section" id="libros">
+
+        <div class="section-title">
+
+            <span>COLECCIÓN</span>
+
+            <h2>Libros destacados</h2>
+
+            <p>
+                Algunos de nuestros libros disponibles.
+            </p>
+
+        </div>
+
+
+        <div class="books-container">
+
+
+            <div class="book-card" data-categoria="Terror">
+
+                <div class="book-cover terror">
+                    👻
+                </div>
+
+                <div class="book-info">
+
+                    <span>TERROR</span>
+
+                    <h3>La casa oscura</h3>
+
+                    <p>
+                        Autor: Carlos Martínez
+                    </p>
+
+                    <button onclick="verLibro('La casa oscura')">
+                        Ver libro
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="book-card" data-categoria="Amor">
+
+                <div class="book-cover amor">
+                    ❤️
+                </div>
+
+                <div class="book-info">
+
+                    <span>AMOR</span>
+
+                    <h3>Cartas de amor</h3>
+
+                    <p>
+                        Autor: Laura Gómez
+                    </p>
+
+                    <button onclick="verLibro('Cartas de amor')">
+                        Ver libro
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="book-card" data-categoria="Comedia">
+
+                <div class="book-cover comedia">
+                    😂
+                </div>
+
+                <div class="book-info">
+
+                    <span>COMEDIA</span>
+
+                    <h3>Una vida de locos</h3>
+
+                    <p>
+                        Autor: Juan Pérez
+                    </p>
+
+                    <button onclick="verLibro('Una vida de locos')">
+                        Ver libro
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="book-card" data-categoria="Fantasía">
+
+                <div class="book-cover fantasia">
+                    🧙
+                </div>
+
+                <div class="book-info">
+
+                    <span>FANTASÍA</span>
+
+                    <h3>El reino mágico</h3>
+
+                    <p>
+                        Autor: Andrés López
+                    </p>
+
+                    <button onclick="verLibro('El reino mágico')">
+                        Ver libro
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- NOSOTROS -->
+    <section class="about" id="nosotros">
+
+        <div class="about-image">
+            📚
+        </div>
+
+        <div class="about-content">
+
+            <span>CONÓCENOS</span>
+
+            <h2>
+                Una biblioteca pensada para ti
+            </h2>
+
+            <p>
+                Biblioteca Digital es una plataforma creada
+                para facilitar el acceso a diferentes libros
+                y mejorar la administración de préstamos.
+            </p>
+
+            <p>
+                Nuestro objetivo es ofrecer un sistema sencillo,
+                moderno y fácil de utilizar para estudiantes
+                y bibliotecarios.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACTO -->
+    <section class="contact-section" id="contacto">
+
+        <div class="section-title">
+
+            <span>CONTACTO</span>
+
+            <h2>¿Necesitas ayuda?</h2>
+
+            <p>
+                Estamos aquí para ayudarte.
+            </p>
+
+        </div>
+
+
+        <div class="contact-container">
+
+            <div class="contact-card">
+                📧
+                <h3>Correo</h3>
+                <p>bibliotech@gmail.com</p>
+            </div>
+
+            <div class="contact-card">
+                📞
+                <h3>Teléfono</h3>
+                <p>3013827473</p>
+            </div>
+
+            <div class="contact-card">
+                📍
+                <h3>Ubicación</h3>
+                <p>Medellín, Colombia</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-container">
+
+            <div>
+                <h3>📚 Biblioteca Digital</h3>
+
+                <p>
+                    Un espacio para aprender,
+                    descubrir y disfrutar.
+                </p>
+            </div>
+
+
+            <div>
+
+                <h3>Enlaces</h3>
+
+                <a href="index.html">Inicio</a>
+                <a href="#categorias">Categorías</a>
+                <a href="#libros">Libros</a>
+
+            </div>
+
+
+            <div>
+
+                <h3>Contacto</h3>
+
+                <p>📧 bibliotech@gmail.com</p>
+                <p>📞 3013827473</p>
+
+            </div>
+
+
+            <div>
+
+                <h3>Síguenos</h3>
+
+                <div class="socials">
+
+                    <a href="#">📘</a>
+                    <a href="#">📸</a>
+                    <a href="#">🎵</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            © 2026 Biblioteca Digital
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

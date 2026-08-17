@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Libros | Biblioteca Digital</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            📚 Biblioteca <span>Digital</span>
+        </div>
+
+        <a href="dashboard.html" class="btn-login">
+            ← Volver
+        </a>
+
+    </header>
+
+
+    <main>
+
+        <section class="books-section">
+
+            <div class="section-title">
+
+                <span>CATÁLOGO</span>
+
+                <h2>📚 Libros disponibles</h2>
+
+                <p>
+                    Encuentra un libro y solicita tu préstamo.
+                </p>
+
+            </div>
+
+
+            <!-- BUSCADOR -->
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="buscarCatalogo"
+                    placeholder="🔎 Buscar libro o autor..."
+                    onkeyup="buscarCatalogo()"
+                >
+
+            </div>
+
+
+            <!-- LIBROS -->
+
+            <div
+                class="books-container"
+                id="contenedorLibros"
+            >
+
+            </div>
+
+
+            <!-- MENSAJE SI NO HAY LIBROS -->
+
+            <div
+                id="sinLibros"
+                class="sin-prestamos"
+            >
+
+                📚 No hay libros disponibles.
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

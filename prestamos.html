@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Gestionar Préstamos | Biblioteca Digital</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo">
+            📚 Biblioteca <span>Digital</span>
+        </div>
+
+        <a href="dashboard.html" class="btn-login">
+            ← Volver
+        </a>
+
+    </header>
+
+
+    <!-- CONTENIDO -->
+
+    <main class="prestamos-page">
+
+        <div class="section-title">
+
+            <span>ADMINISTRACIÓN</span>
+
+            <h1>📖 Gestionar préstamos</h1>
+
+            <p>
+                Consulta y administra los préstamos de la biblioteca.
+            </p>
+
+        </div>
+
+
+        <!-- BUSCADOR -->
+
+        <div class="prestamos-search">
+
+            <input
+                type="text"
+                id="buscarPrestamo"
+                placeholder="Buscar por usuario o libro..."
+                onkeyup="buscarPrestamo()"
+            >
+
+        </div>
+
+
+        <!-- TABLA -->
+
+        <div class="tabla-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Usuario</th>
+
+                        <th>Libro</th>
+
+                        <th>Fecha préstamo</th>
+
+                        <th>Fecha devolución</th>
+
+                        <th>Estado</th>
+
+                        <th>Acciones</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody id="tablaPrestamos">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        <!-- MENSAJE -->
+
+        <div
+            id="sinPrestamos"
+            class="sin-prestamos"
+        >
+
+            📚 No hay préstamos registrados.
+
+        </div>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

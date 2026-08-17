@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | Biblioteca Digital</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- HEADER DEL DASHBOARD -->
+
+    <header class="dashboard-header">
+
+        <div class="logo">
+            📚 Biblioteca <span>Digital</span>
+        </div>
+
+
+        <div class="user-menu">
+
+            <span id="nombreUsuario">
+                Usuario
+            </span>
+
+            <button onclick="cerrarSesion()">
+                🚪 Cerrar sesión
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- DASHBOARD -->
+
+    <main class="dashboard">
+
+
+        <div class="dashboard-welcome">
+
+            <div>
+
+                <span>
+                    PANEL PRINCIPAL
+                </span>
+
+                <h1>
+                    ¡Bienvenido, <strong id="nombreDashboard">
+                    Usuario
+                    </strong>! 👋
+                </h1>
+
+                <p id="rolUsuario">
+                    Usuario de Biblioteca Digital
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- TARJETAS -->
+
+        <div class="dashboard-cards">
+
+
+            <div class="dashboard-card">
+
+                <div class="dashboard-icon">
+                    📚
+                </div>
+
+                <h3>Libros</h3>
+
+                <p>
+                    Explora nuestro catálogo.
+                </p>
+
+                <button onclick="mostrarMensaje('libros')">
+                    Ver libros
+                </button>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="dashboard-icon">
+                    📖
+                </div>
+
+                <h3>Mis préstamos</h3>
+
+                <p>
+                    Consulta tus préstamos.
+                </p>
+
+                <button onclick="mostrarMensaje('prestamos')">
+                    Ver préstamos
+                </button>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="dashboard-icon">
+                    🔎
+                </div>
+
+                <h3>Buscar libros</h3>
+
+                <p>
+                    Encuentra tu próximo libro.
+                </p>
+
+                <button onclick="mostrarMensaje('buscar')">
+                    Buscar
+                </button>
+
+            </div>
+
+
+            <div class="dashboard-card">
+
+                <div class="dashboard-icon">
+                    👤
+                </div>
+
+                <h3>Mi perfil</h3>
+
+                <p>
+                    Consulta tus datos.
+                </p>
+
+                <button onclick="mostrarMensaje('perfil')">
+                    Ver perfil
+                </button>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- OPCIONES DEL BIBLIOTECARIO -->
+
+        <section id="panelBibliotecario"
+                 class="admin-panel"
+                 style="display: none;">
+
+            <h2>
+                🛠️ Administración
+            </h2>
+
+            <p>
+                Estas opciones están disponibles
+                para los bibliotecarios.
+            </p>
+
+
+            <div class="admin-buttons">
+                
+                <a href="./prestamos.html" class="btn-dashboard">
+                    📖 Gestionar prestamos
+                </a>
+
+                <button onclick="mostrarMensaje('agregar')">
+                    ➕ Agregar libro
+                </button>
+
+                <button onclick="mostrarMensaje('usuarios')">
+                    👥 Gestionar usuarios
+                </button>
+
+                <button onclick="mostrarMensaje('reportes')">
+                    📊 Ver reportes
+                </button>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
